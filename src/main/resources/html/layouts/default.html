@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org"
+				xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+<head th:replace="~{layouts/fragments/header.html :: head}"></head>
+<body>
+	<nav th:replace="~{layouts/fragments/navbar.html :: nav}" ></nav>
+
+	<main>
+		<section class="portada">
+			<div class="container">
+				<div layout:fragment="page-content"></div>
+			</div>
+		</section>
+	</main>
+
+	<footer  th:replace="~{layouts/fragments/footer.html :: footer}" ></footer>
+	
+	<th:block th:replace="~{layouts/fragments/scripts.html :: scripts}"></th:block>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org"
+				xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout" layout:decorate="~{layouts/default}">
+	
+
+<body>
+
+			<div class="container" layout:fragment="page-content">
+				<div class="row gy-4 gx-lg-5">
+
+					<!-- Texto lateral -->
+					<div class="col-lg-5">
+						<h1 class="portada-titulo" th:text="#{signUp.title}"></h1>
+						<p class="portada-texto" th:text="#{signUp.description}"></p>
+						<p class="texto-ayuda">
+							<span th:text="#{signUp.textoAyuda}"></span>
+							<a th:href="@{/login}" th:text="#{btn.login}"></a>
+						</p>
+					</div>
+
+					<!-- Formulario -->
+					<div class="col-lg-7">
+						<form id="formRegistro" class="formulario" th:object="${form}" th:action="@{/registro}" method="post" novalidate>
+							<div class="row g-3">
+
+								<div class="col-12">
+									<label for="nombreCompleto" class="form-label" th:text="#{form.nombreCompleto}"></label>
+									<input type="text" class="form-control" id="nombreCompleto" th:field="*{nombreCompleto}"
+										autocomplete="name" aria-describedby="error-nombreCompleto">
+									<div class="mensaje-error" id="error-nombreCompleto" role="alert"></div>
+								</div>
+								
+								<div class="col-12">
+									<label for="nombreUsuario" class="form-label" th:text="#{form.user}"></label>
+									<input type="text" class="form-control" id="nombreUsuario" th:field="*{nombreUsuario}"
+										autocomplete="username" autocapitalize="none" spellcheck="false"
+										aria-describedby="error-nombreUsuario">
+									<div class="mensaje-error" id="error-nombreUsuario" role="alert"></div>
+								</div>
+								
+								<div class="col-12">
+									<label for="email" class="form-label" th:text="#{form.email}"></label>
+									<input type="email" class="form-control" id="email" th:field="*{email}"
+										autocomplete="email" autocapitalize="none" spellcheck="false"
+										aria-describedby="error-email">
+									<div class="mensaje-error" id="error-email" role="alert"></div>
+								</div>
+								
+								<div class="col-md-6">
+									<label for="password" class="form-label" th:text="#{form.password}"></label>
+									<div class="input-group">
+										<input type="password" class="form-control" id="password" th:field="*{password}"
+											autocomplete="new-password" aria-describedby="error-password">
+										<button class="btn btn-lab-contorno btn-ver-password" type="button"
+											id="btnVerPassword" aria-pressed="false"
+											aria-controls="password confirmarPassword" th:text="#{btn.mostrar}"></button>
+									</div>
+									<div class="mensaje-error" id="error-password" role="alert"></div>
+								</div>
+								
+								<div class="col-md-6">
+									<label for="confirmarPassword" class="form-label" th:text="#{form.repeatPassword}"></label>
+									<input type="password" class="form-control" id="confirmarPassword" th:field="*{confirmarPassword}"
+										autocomplete="new-password" aria-describedby="error-confirmarPassword">
+									<div class="mensaje-error" id="error-confirmarPassword" role="alert"></div>
+								</div>
+
+								<div class="col-12">
+									<p class="requisitos-titulo mb-0" th:text="#{password.requisito}"></p>
+									<ul class="requisitos" id="requisitosPassword">
+										<li data-regla="largo" th:text="#{password.regla1}"></li>
+										<li data-regla="espacios" th:text="#{password.regla2}"></li>
+										<li data-regla="mayuscula" th:text="#{password.regla3}"></li>
+										<li data-regla="minuscula" th:text="#{password.regla4}"></li>
+										<li data-regla="numero" th:text="#{password.regla5}"></li>
+									</ul>
+								</div>
+
+								<div class="col-12">
+									<div class="d-grid d-sm-flex gap-2 mt-2">
+										<button type="submit" class="btn btn-lab" th:text="#{btn.crearCuenta}" ></button>
+									</div>
+								</div>
+
+							</div>
+						</form>
+					</div>
+
+				</div>
+			</div>
+	
+</body>
+</html>

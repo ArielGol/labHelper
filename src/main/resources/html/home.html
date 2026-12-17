@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org"
+				xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout" layout:decorate="~{layouts/default}" >
+
+<body>
+			<div class="container" layout:fragment="page-content">
+				<div class="row align-items-center gy-5">
+
+					<!-- Texto de bienvenida -->
+					<div class="col-lg-6">
+						<h1 class="portada-titulo" th:text="#{home.title}"></h1>
+						<p class="portada-texto" th:text="#{home.description}"></p>
+
+						<div class="d-grid d-sm-flex gap-2">
+							<a class="btn btn-lab" th:href="@{/login}" th:text="#{btn.login}"></a>
+							<a class="btn btn-lab-contorno" th:href="@{/signUp}" th:text="#{btn.registro}"></a>
+						</div>
+						<p class="texto-ayuda" th:text="#{home.textoAyuda}"></p>
+					</div>
+
+					<!-- Ejemplo de hoja de resultados -->
+					<div class="col-lg-6">
+						<figure class="hoja" aria-label="Ejemplo de hoja de resultados de un ensayo">
+							<figcaption class="hoja-cabecera">
+								<span class="hoja-titulo" th:text="#{ejemplo.titulo}" ></span>
+								<span class="hoja-nota" th:text="#{ejemplo.nota}"></span>
+							</figcaption>
+
+							<ul class="list-unstyled mb-0">
+								<li class="fila">
+									<div class="fila-datos">
+										<div>
+											<span class="fila-parametro" th:text="#{ejemplo.parametro1}"></span>
+											<span class="fila-valor" th:text="#{ejemplo.valor1}"></span>
+											<span class="fila-rango" th:text="#{ejemplo.rango1}"></span>
+										</div>
+										<span class="fila-estado cumple"  th:text="#{ejemplo.cumple}"></span>
+									</div>
+									<div class="pista" aria-hidden="true">
+										<span class="banda" style="left: 46.4%; width: 14.3%;"></span>
+										<span class="marcador cumple" data-pos="51.4" style="left: 51.4%;"></span>
+									</div>
+								</li>
+
+								<li class="fila">
+									<div class="fila-datos">
+										<div>
+											<span class="fila-parametro" th:text="#{ejemplo.parametro2}"></span>
+											<span class="fila-valor" th:text="#{ejemplo.valor2}"></span>
+											<span class="fila-rango" th:text="#{ejemplo.rango2}"></span>
+										</div>
+										<span class="fila-estado cumple" th:text="#{ejemplo.cumple}"></span>
+									</div>
+									<div class="pista" aria-hidden="true">
+										<span class="banda" style="left: 0%; width: 50%;"></span>
+										<span class="marcador cumple" data-pos="31" style="left: 31%;"></span>
+									</div>
+								</li>
+
+								<li class="fila">
+									<div class="fila-datos">
+										<div>
+											<span class="fila-parametro" th:text="#{ejemplo.parametro3}"></span>
+											<span class="fila-valor" th:text="#{ejemplo.valor3}"></span>
+											<span class="fila-rango" th:text="#{ejemplo.rango3}"></span>
+										</div>
+										<span class="fila-estado no-cumple" th:text="#{ejemplo.noCumple}">No cumple</span>
+									</div>
+									<div class="pista" aria-hidden="true">
+										<span class="banda" style="left: 10%; width: 40%;"></span>
+										<span class="marcador no-cumple" data-pos="5" style="left: 5%;"></span>
+									</div>
+								</li>
+							</ul>
+						</figure>
+					</div>
+
+				</div>
+			</div>
+
+</body>
+</html>

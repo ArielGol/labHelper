@@ -80,11 +80,34 @@
   <classpathentry kind="var" path="M2_REPO/org/springframework/spring-orm/6.2.19/spring-orm-6.2.19.jar"/>
   <classpathentry kind="var" path="M2_REPO/org/springframework/spring-aspects/6.2.19/spring-aspects-6.2.19.jar"/>
   <classpathentry kind="var" path="M2_REPO/org/aspectj/aspectjweaver/1.9.25.1/aspectjweaver-1.9.25.1.jar"/>
+  <classpathentry kind="var" path="M2_REPO/org/springframework/boot/spring-boot-starter-web/3.5.15/spring-boot-starter-web-3.5.15.jar"/>
+  <classpathentry kind="var" path="M2_REPO/org/springframework/boot/spring-boot-starter-json/3.5.15/spring-boot-starter-json-3.5.15.jar"/>
+  <classpathentry kind="var" path="M2_REPO/org/springframework/spring-web/6.2.19/spring-web-6.2.19.jar"/>
+  <classpathentry kind="var" path="M2_REPO/com/fasterxml/jackson/core/jackson-databind/2.21.4/jackson-databind-2.21.4.jar"/>
+  <classpathentry kind="var" path="M2_REPO/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.jar"/>
+  <classpathentry kind="var" path="M2_REPO/com/fasterxml/jackson/core/jackson-core/2.21.4/jackson-core-2.21.4.jar"/>
+  <classpathentry kind="var" path="M2_REPO/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.21.4/jackson-datatype-jdk8-2.21.4.jar"/>
+  <classpathentry kind="var" path="M2_REPO/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.21.4/jackson-datatype-jsr310-2.21.4.jar"/>
+  <classpathentry kind="var" path="M2_REPO/com/fasterxml/jackson/module/jackson-module-parameter-names/2.21.4/jackson-module-parameter-names-2.21.4.jar"/>
+  <classpathentry kind="var" path="M2_REPO/org/springframework/boot/spring-boot-starter-tomcat/3.5.15/spring-boot-starter-tomcat-3.5.15.jar"/>
+  <classpathentry kind="var" path="M2_REPO/org/apache/tomcat/embed/tomcat-embed-core/10.1.55/tomcat-embed-core-10.1.55.jar"/>
+  <classpathentry kind="var" path="M2_REPO/org/apache/tomcat/embed/tomcat-embed-el/10.1.55/tomcat-embed-el-10.1.55.jar"/>
+  <classpathentry kind="var" path="M2_REPO/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.55/tomcat-embed-websocket-10.1.55.jar"/>
+  <classpathentry kind="var" path="M2_REPO/org/springframework/spring-webmvc/6.2.19/spring-webmvc-6.2.19.jar"/>
+  <classpathentry kind="var" path="M2_REPO/org/springframework/boot/spring-boot-starter-thymeleaf/3.5.15/spring-boot-starter-thymeleaf-3.5.15.jar"/>
+  <classpathentry kind="var" path="M2_REPO/org/thymeleaf/thymeleaf-spring6/3.1.5.RELEASE/thymeleaf-spring6-3.1.5.RELEASE.jar"/>
+  <classpathentry kind="var" path="M2_REPO/org/thymeleaf/thymeleaf/3.1.5.RELEASE/thymeleaf-3.1.5.RELEASE.jar"/>
+  <classpathentry kind="var" path="M2_REPO/org/attoparser/attoparser/2.0.7.RELEASE/attoparser-2.0.7.RELEASE.jar" sourcepath="M2_REPO/org/attoparser/attoparser/2.0.7.RELEASE/attoparser-2.0.7.RELEASE-sources.jar"/>
+  <classpathentry kind="var" path="M2_REPO/org/unbescape/unbescape/1.1.6.RELEASE/unbescape-1.1.6.RELEASE.jar" sourcepath="M2_REPO/org/unbescape/unbescape/1.1.6.RELEASE/unbescape-1.1.6.RELEASE-sources.jar"/>
   <classpathentry kind="var" path="M2_REPO/com/mysql/mysql-connector-j/8.4.0/mysql-connector-j-8.4.0.jar"/>
   <classpathentry kind="var" path="M2_REPO/org/springframework/boot/spring-boot-starter-security/3.5.15/spring-boot-starter-security-3.5.15.jar"/>
   <classpathentry kind="var" path="M2_REPO/org/springframework/security/spring-security-config/6.5.11/spring-security-config-6.5.11.jar"/>
   <classpathentry kind="var" path="M2_REPO/org/springframework/security/spring-security-core/6.5.11/spring-security-core-6.5.11.jar"/>
   <classpathentry kind="var" path="M2_REPO/org/springframework/security/spring-security-crypto/6.5.11/spring-security-crypto-6.5.11.jar"/>
   <classpathentry kind="var" path="M2_REPO/org/springframework/security/spring-security-web/6.5.11/spring-security-web-6.5.11.jar"/>
-  <classpathentry kind="var" path="M2_REPO/org/springframework/spring-web/6.2.19/spring-web-6.2.19.jar"/>
+  <classpathentry kind="var" path="M2_REPO/nz/net/ultraq/thymeleaf/thymeleaf-layout-dialect/4.0.1/thymeleaf-layout-dialect-4.0.1.jar"/>
+  <classpathentry kind="var" path="M2_REPO/org/apache/groovy/groovy/4.0.32/groovy-4.0.32.jar"/>
+  <classpathentry kind="var" path="M2_REPO/nz/net/ultraq/groovy/groovy-extensions/4.0.0/groovy-extensions-4.0.0.jar"/>
+  <classpathentry kind="var" path="M2_REPO/nz/net/ultraq/thymeleaf/thymeleaf-expression-processor/4.0.0/thymeleaf-expression-processor-4.0.0.jar"/>
+  <classpathentry kind="var" path="M2_REPO/org/springframework/boot/spring-boot-devtools/3.5.15/spring-boot-devtools-3.5.15.jar"/>
 </classpath>

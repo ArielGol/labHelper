@@ -1,0 +1,337 @@
+/* ---------- Paleta ---------- */
+:root {
+	--fondo: #F3F7F8;
+	--superficie: #FFFFFF;
+	--texto: #243B45;
+	--texto-suave: #5A6F78;
+	--primario: #36707C;
+	--primario-hover: #2B5C66;
+	--acento: #DCEBEE;
+	--banda: #BCD8DE;
+	--pista: #E8EEF0;
+	--borde: #D5E2E6;
+	--cumple: #2F7A57;
+	--no-cumple: #A4574A;
+}
+
+/* ---------- Base ---------- */
+body {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+	background: var(--fondo);
+	color: var(--texto);
+	font-family: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+main {
+	flex: 1;
+}
+
+a:focus-visible,
+button:focus-visible {
+	outline: 2px solid var(--primario);
+	outline-offset: 2px;
+}
+
+/* ---------- Botones ---------- */
+.btn-lab {
+	--bs-btn-color: #fff;
+	--bs-btn-bg: var(--primario);
+	--bs-btn-border-color: var(--primario);
+	--bs-btn-hover-color: #fff;
+	--bs-btn-hover-bg: var(--primario-hover);
+	--bs-btn-hover-border-color: var(--primario-hover);
+	--bs-btn-active-color: #fff;
+	--bs-btn-active-bg: var(--primario-hover);
+	--bs-btn-active-border-color: var(--primario-hover);
+	--bs-btn-focus-shadow-rgb: 54, 112, 124;
+	--bs-btn-padding-x: 1.4rem;
+	--bs-btn-padding-y: 0.55rem;
+	--bs-btn-font-weight: 500;
+}
+
+.btn-lab-contorno {
+	--bs-btn-color: var(--primario);
+	--bs-btn-bg: transparent;
+	--bs-btn-border-color: var(--primario);
+	--bs-btn-hover-color: var(--primario-hover);
+	--bs-btn-hover-bg: var(--acento);
+	--bs-btn-hover-border-color: var(--primario);
+	--bs-btn-active-color: var(--primario-hover);
+	--bs-btn-active-bg: var(--acento);
+	--bs-btn-active-border-color: var(--primario);
+	--bs-btn-focus-shadow-rgb: 54, 112, 124;
+	--bs-btn-padding-x: 1.4rem;
+	--bs-btn-padding-y: 0.55rem;
+	--bs-btn-font-weight: 500;
+}
+
+/* ---------- Barra superior ---------- */
+.barra-superior {
+	background: var(--superficie);
+	border-bottom: 1px solid var(--borde);
+}
+
+.marca {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	color: var(--primario);
+	font-weight: 600;
+}
+
+.marca:hover {
+	color: var(--primario-hover);
+}
+
+.barra-superior .nav-link {
+	color: var(--texto-suave);
+}
+
+.barra-superior .nav-link.active {
+	color: var(--primario);
+	font-weight: 500;
+}
+
+/* ---------- Portada ---------- */
+.portada {
+	padding: 3rem 0 4rem;
+}
+
+@media (min-width: 992px) {
+	.portada {
+		padding: 5rem 0 6rem;
+	}
+}
+
+.portada-titulo {
+	font-size: clamp(1.9rem, 4.2vw, 2.9rem);
+	font-weight: 600;
+	line-height: 1.15;
+	letter-spacing: -0.01em;
+}
+
+.portada-texto {
+	max-width: 46ch;
+	margin: 1rem 0 1.5rem;
+	color: var(--texto-suave);
+	font-size: 1.125rem;
+}
+
+.texto-ayuda {
+	margin: 0.9rem 0 0;
+	color: var(--texto-suave);
+	font-size: 0.9375rem;
+}
+
+/* ---------- Hoja de resultados de ejemplo ---------- */
+.hoja {
+	margin: 0;
+	background: var(--superficie);
+	border: 1px solid var(--borde);
+	border-radius: 8px;
+}
+
+.hoja-cabecera {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: baseline;
+	gap: 0.25rem 1rem;
+	padding: 1rem 1.25rem;
+	border-bottom: 1px solid var(--borde);
+}
+
+.hoja-titulo {
+	font-weight: 600;
+}
+
+.hoja-nota {
+	color: var(--texto-suave);
+	font-size: 0.8125rem;
+}
+
+.fila {
+	padding: 1rem 1.25rem;
+	border-bottom: 1px solid var(--borde);
+}
+
+.fila:last-child {
+	border-bottom: 0;
+}
+
+.fila-datos {
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+	gap: 1rem;
+}
+
+.fila-parametro {
+	font-weight: 500;
+}
+
+.fila-valor {
+	margin-left: 0.5rem;
+	font-variant-numeric: tabular-nums;
+}
+
+.fila-rango {
+	display: block;
+	color: var(--texto-suave);
+	font-size: 0.8125rem;
+}
+
+.fila-estado {
+	font-size: 0.875rem;
+	font-weight: 500;
+	white-space: nowrap;
+}
+
+.fila-estado.cumple {
+	color: var(--cumple);
+}
+
+.fila-estado.no-cumple {
+	color: var(--no-cumple);
+}
+
+.pista {
+	position: relative;
+	height: 6px;
+	margin-top: 0.8rem;
+	background: var(--pista);
+	border-radius: 3px;
+}
+
+.banda {
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	background: var(--banda);
+	border-radius: 3px;
+}
+
+.marcador {
+	position: absolute;
+	top: 50%;
+	width: 14px;
+	height: 14px;
+	margin: -7px 0 0 -7px;
+	border: 2px solid var(--superficie);
+	border-radius: 50%;
+}
+
+.marcador.cumple {
+	background: var(--cumple);
+}
+
+.marcador.no-cumple {
+	background: var(--no-cumple);
+}
+
+/* ---------- Pie ---------- */
+.pie {
+	padding: 1.5rem 0;
+	border-top: 1px solid var(--borde);
+	color: var(--texto-suave);
+}
+
+/* ---------- Enlaces dentro de textos de ayuda ---------- */
+.texto-ayuda a {
+	color: var(--primario);
+	font-weight: 500;
+}
+
+.texto-ayuda a:hover {
+	color: var(--primario-hover);
+}
+
+/* ---------- Formulario de registro ---------- */
+.formulario {
+	background: var(--superficie);
+	border: 1px solid var(--borde);
+	border-radius: 8px;
+	padding: 1.5rem 1.25rem;
+}
+
+@media (min-width: 576px) {
+	.formulario {
+		padding: 2rem;
+	}
+}
+
+.formulario .form-label {
+	margin-bottom: 0.35rem;
+	font-weight: 500;
+}
+
+.formulario .form-control,
+.formulario .form-select {
+	padding: 0.6rem 0.75rem;
+	border-color: var(--borde);
+	color: var(--texto);
+}
+
+.formulario .form-control:focus,
+.formulario .form-select:focus {
+	border-color: var(--primario);
+	box-shadow: 0 0 0 0.2rem rgba(54, 112, 124, 0.2);
+}
+
+.formulario .campo-error {
+	border-color: var(--no-cumple);
+}
+
+.btn-ver-password {
+	--bs-btn-padding-x: 0.9rem;
+	min-width: 5.5rem;
+}
+
+.mensaje-error {
+	margin-top: 0.3rem;
+	color: var(--no-cumple);
+	font-size: 0.875rem;
+}
+
+.mensaje-error:empty {
+	display: none;
+}
+
+/* ---------- Requisitos de la contraseña ---------- */
+.requisitos-titulo {
+	font-size: 0.875rem;
+	font-weight: 500;
+}
+
+.requisitos {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 0.2rem 1rem;
+	margin: 0.35rem 0 0;
+	padding: 0;
+	list-style: none;
+	color: var(--texto-suave);
+	font-size: 0.875rem;
+}
+
+@media (min-width: 576px) {
+	.requisitos {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+
+.requisitos li::before {
+	content: "\25CB";
+	display: inline-block;
+	width: 1.25rem;
+}
+
+.requisitos li.cumplida {
+	color: var(--cumple);
+}
+
+.requisitos li.cumplida::before {
+	content: "\2713";
+}

@@ -4,11 +4,16 @@ import java.time.LocalDateTime;
 import java.util.HashSet;
 import java.util.Set;
 
+import ar.com.codigomariano.labHelper.enums.TipoRol;
 import ar.com.codigomariano.labHelper.helpers.Utils;
 import ar.com.codigomariano.labHelper.helpers.ValidationUtils;
 import jakarta.persistence.CascadeType;
+import jakarta.persistence.CollectionTable;
 import jakarta.persistence.Column;
+import jakarta.persistence.ElementCollection;
 import jakarta.persistence.Entity;
+import jakarta.persistence.EnumType;
+import jakarta.persistence.Enumerated;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.JoinTable;
 import jakarta.persistence.ManyToMany;
@@ -50,13 +55,12 @@ public class Usuario extends Persistible {
 	@JoinColumn(name= "PASSWORD_ID")
     private Password contrasenia;
 	
-	@ManyToMany(cascade = {CascadeType.PERSIST, CascadeType.MERGE})
-	@JoinTable(
-	    name = "ROLES_USUARIOS",
-	    joinColumns = @JoinColumn(name = "USUARIO_ID", referencedColumnName = "ID"),
-	    inverseJoinColumns = @JoinColumn(name = "ROL_ID", referencedColumnName = "ID")
-	)
-    private Set<Rol> roles;
+	
+	@Enumerated(EnumType.ORDINAL)
+	@ElementCollection(targetClass = TipoRol.class)
+	@CollectionTable(name="ROLES_USUARIOS", joinColumns =@JoinColumn(name="USUARIO_ID"))
+	@Column(name="ROL_ID")
+    private Set<TipoRol> roles;
     
     @Column(name= "NOMBRE_COMPLETO")
     private String nombreCompleto;
@@ -95,7 +99,7 @@ public class Usuario extends Persistible {
 	public String getNombreCompleto() {
 		return nombreCompleto;
 	}
-    public Set<Rol> getRoles(){
+    public Set<TipoRol> getRoles(){
     	return roles;
     }
 
@@ -144,18 +148,18 @@ public class Usuario extends Persistible {
 		}
 		this.nombreUsuario = nombreUsuario;
 	}
-	public void agregarRol(Rol rol) {
+	public void agregarRol(TipoRol rol) {
 		if(rol == null) {
 			throw new IllegalArgumentException(ROL_OBLIGATORIO);
 		}
     	this.roles.add(rol);
     }
-    public void eliminarRol(Rol rol) {
+    public void eliminarRol(TipoRol rol) {
     	this.roles.remove(rol);
     }
 
     
-    public boolean tieneRol(Rol rol) {
+    public boolean tieneRol(TipoRol rol) {
     	return this.roles.contains(rol);
     }
 

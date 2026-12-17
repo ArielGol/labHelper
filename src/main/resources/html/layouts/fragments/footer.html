@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html  xmlns:th="http://www.thymeleaf.org"
+				xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+	<footer class="pie">
+		<div class="container">
+			<small>
+				&copy; <span id="anio" th:text="${#temporals.year(#temporals.createNow())}"></span>
+				<span th:text="#{footer.title}"></span>
+			</small>
+		</div>
+	</footer>
+</html>

@@ -24,7 +24,7 @@ public class UsuarioServiceImpl extends CRUDServiceImpl<Usuario, UsuarioReposito
 	@Override
 	public Usuario obtener(Long id) {
 		Optional<Usuario> user= this.repositorio.findById(id);
-		return user.get();
+		return (user.isPresent()? user.get() : null);
 	}
 
 	@Override
